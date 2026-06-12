@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "Naruto",
+    "genre": "Action",
+    "status": "Tugagan",
+    "cover": "images/naruto.jpg",
+    "rating": 9.2,
+    "chapters": 700,
+    "description": "Ninja bo'lishni orzu qilgan Naruto Uzumaki haqidagi epik saga."
+  },
+  {
+    "id": 2,
+    "title": "Attack on Titan",
+    "genre": "Dark Fantasy",
+    "status": "Tugagan",
+    "cover": "images/aot.jpg",
+    "rating": 9.8,
+    "chapters": 139,
+    "description": "Titanlar hujumidan omon qolgan odamlar haqida."
+  },
+  {
+    "id": 3,
+    "title": "One Piece",
+    "genre": "Adventure",
+    "status": "Davom etmoqda",
+    "cover": "images/onepiece.jpg",
+    "rating": 9.5,
+    "chapters": 1100,
+    "description": "Luffy va uning jo'ralari dengizda sarguzashti."
+  }
+]

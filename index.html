@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MangaUz — Manga Kutubxonasi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">📚 MangaUz</div>
+    <nav>
+      <input type="text" id="search" placeholder="Manga qidiring...">
+      <select id="genre-filter">
+        <option value="">Barcha janrlar</option>
+        <option value="Action">Action</option>
+        <option value="Adventure">Adventure</option>
+        <option value="Dark Fantasy">Dark Fantasy</option>
+      </select>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Sevimli Mangangizni Toping</h1>
+    <p>Minglab manga, bepul, o'zbek tilida</p>
+  </section>
+
+  <!-- Manga grid -->
+  <main>
+    <div class="section-title">
+      <h2>Barcha Mangalar</h2>
+      <span id="count"></span>
+    </div>
+    <div id="manga-grid" class="grid"></div>
+  </main>
+
+  <!-- Modal -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <button id="close-modal">✕</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2024 MangaUz — O'zbekiston manga hamjamiyati</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
